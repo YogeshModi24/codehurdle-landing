@@ -136,6 +136,10 @@ export function TestimonialsSection() {
           ))}
         </div>
 
+        {/* Fictional demo disclaimer note */}
+        <p className="text-center font-mono text-[11px] text-slate/50 mt-10">
+          * Candidate profiles and company names are illustrative placeholders for product demonstration purposes and do not imply official corporate endorsement.
+        </p>
       </div>
     </section>
   );

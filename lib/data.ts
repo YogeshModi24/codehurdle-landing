@@ -364,7 +364,7 @@ export const footerSections: FooterSection[] = [
   {
     title: "Mock Interviews",
     links: [
-      { label: "AI Voice Evaluator", href: "#features font-bold" },
+      { label: "AI Voice Evaluator", href: "#features" },
       { label: "Peer Match Network", href: "#features" },
       { label: "Company Sprint Sets", href: "#features" },
       { label: "System Design Prep", href: "#features" },
