@@ -6,7 +6,7 @@
 
 ## 🎬 Recorded Walkthrough Video & Demo
 
-[![CodeHurdle Landing Page Walkthrough](./public/walkthrough.webp)](./public/walkthrough.mp4)
+[![CodeHurdle Landing Page Walkthrough](./public/walkthrough.mp4)](./public/walkthrough.mp4)
 
 - **Recorded Walkthrough MP4 Video**: [`public/walkthrough.mp4`](./public/walkthrough.mp4) (Full browser interaction demonstrating the Hero section, React Bits heading shimmer, JudgeRunner test ticks, Spotlight card hover, scroll-triggered skill metrics, FAQ tabs/accordion, and CTA border gradient).
 - **Recording Script**: See [WALKTHROUGH_SCRIPT.md](./WALKTHROUGH_SCRIPT.md) for the timestamped video presentation outline.
